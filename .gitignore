@@ -13,5 +13,5 @@ Thumbs.db
 
 # Temp
 *.tmp
+# Hinweis: wiki/log.md ist bewusst getrackt — das Muster *.log trifft es nicht.
 *.log
-!wiki/log.md
